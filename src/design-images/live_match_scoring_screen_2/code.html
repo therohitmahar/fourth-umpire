@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scoring More Options Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF6B00","primary-dark": "#CC5500",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#121212",
+                        "surface-dark": "#1e1e1e",
+                        "surface-light": "#ffffff",
+                        "deep-dark": "#0E1A13", // Custom requested background
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .high-contrast-text {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(600px, 100dvh);
+            touch-action: manipulation;
+        }.content-blur {
+            filter: blur(4px) brightness(0.7);
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display h-screen flex flex-col overflow-hidden text-gray-900 dark:text-gray-100 selection:bg-primary selection:text-white relative">
+<div class="flex flex-col h-full content-blur">
+<div class="pt-2 px-4 flex justify-between items-center text-xs font-medium text-gray-500 dark:text-gray-400">
+<span>Match #42</span>
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>LIVE</span>
+</div>
+</div>
+<header class="flex-none px-4 py-6 flex flex-col items-center justify-center gap-2">
+<div class="flex items-baseline justify-center">
+<span class="text-8xl font-black text-primary tracking-tighter tabular-nums leading-none drop-shadow-sm">142<span class="text-5xl text-gray-400 dark:text-gray-600 font-bold ml-1">/2</span></span>
+</div>
+<div class="mt-2 bg-white dark:bg-surface-dark px-6 py-2 rounded-full shadow-sm border border-gray-200 dark:border-gray-800 flex items-center gap-3">
+<span class="text-xs text-gray-400 uppercase tracking-widest font-bold">OVERS</span>
+<span class="text-3xl font-bold text-gray-800 dark:text-gray-100 tabular-nums leading-none">14.2<span class="text-lg text-gray-400 font-medium">/20</span></span>
+</div>
+</header>
+<div class="flex-grow"></div>
+<section class="flex-none px-4 pb-4 w-full max-w-md mx-auto">
+<div class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-sm border border-gray-200 dark:border-gray-800">
+<div class="flex justify-between items-center mb-3">
+<span class="text-xs font-bold uppercase text-gray-500 dark:text-gray-400 tracking-widest">This Over</span>
+<span class="text-sm font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">11 Runs</span>
+</div>
+<div class="flex justify-between gap-2 overflow-x-auto no-scrollbar">
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center font-bold text-xl text-gray-700 dark:text-gray-300">
+                    1
+                </div>
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 flex items-center justify-center font-bold text-xl text-gray-400 dark:text-gray-500">
+                    0
+                </div>
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-primary text-white flex items-center justify-center font-black text-xl shadow-lg shadow-primary/30 border-2 border-primary">
+                    4
+                </div>
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-base shadow-lg shadow-red-600/30">
+                    W
+                </div>
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-primary text-white flex items-center justify-center font-black text-xl shadow-lg shadow-primary/30 border-2 border-primary">
+                    6
+                </div>
+<div class="flex-1 aspect-square max-w-[3.5rem] rounded-full bg-transparent border-2 border-dashed border-gray-300 dark:border-gray-700 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+</div>
+</div>
+</div>
+</section>
+<main class="flex-none bg-white dark:bg-surface-dark rounded-t-[2.5rem] shadow-[0_-8px_30px_rgba(0,0,0,0.12)] border-t border-gray-100 dark:border-gray-800 p-5 pb-8">
+<div class="grid grid-cols-3 gap-3 h-auto">
+</div>
+</main>
+</div>
+<div class="absolute inset-0 z-50 flex flex-col justify-end bg-black/60 backdrop-blur-sm animate-fade-in">
+<div class="flex-grow"></div>
+<div class="w-full bg-deep-dark rounded-t-[2rem] shadow-2xl overflow-hidden border-t border-white/10 ring-1 ring-white/5 pb-8">
+<div class="flex justify-center pt-3 pb-1">
+<div class="w-12 h-1.5 bg-gray-600 rounded-full opacity-50"></div>
+</div>
+<div class="px-6 pb-4 pt-2 flex items-center justify-between border-b border-white/5">
+<h2 class="text-xl font-bold text-white tracking-tight">Match Actions</h2>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 text-gray-400 hover:bg-white/10 active:scale-95 transition-all">
+<span class="material-icons">close</span>
+</button>
+</div>
+<div class="p-5 space-y-4">
+<div class="bg-white/5 rounded-2xl p-4 border border-white/5">
+<div class="flex items-center justify-between mb-3">
+<span class="text-sm font-bold text-gray-300 uppercase tracking-wider">Penalty Runs</span>
+<span class="material-icons text-primary text-lg">flag</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="h-14 w-14 rounded-xl bg-white/5 hover:bg-white/10 active:bg-primary border border-white/10 flex items-center justify-center transition-colors">
+<span class="material-icons text-white">remove</span>
+</button>
+<div class="flex-1 h-14 bg-black/40 rounded-xl flex items-center justify-center border border-white/5">
+<span class="text-2xl font-bold text-primary font-mono tabular-nums">0</span>
+</div>
+<button class="h-14 w-14 rounded-xl bg-white/5 hover:bg-white/10 active:bg-primary border border-white/10 flex items-center justify-center transition-colors">
+<span class="material-icons text-white">add</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="col-span-1 h-24 bg-white/5 active:bg-primary/20 hover:bg-white/10 rounded-2xl border border-white/5 flex flex-col items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-icons text-3xl text-orange-400">directions_run</span>
+<span class="text-sm font-bold text-gray-200">Retire Batter</span>
+</button>
+<button class="col-span-1 h-24 bg-white/5 active:bg-primary/20 hover:bg-white/10 rounded-2xl border border-white/5 flex flex-col items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-icons text-3xl text-orange-400">tune</span>
+<span class="text-sm font-bold text-gray-200">Match Settings</span>
+</button>
+<button class="col-span-1 h-24 bg-white/5 active:bg-primary/20 hover:bg-white/10 rounded-2xl border border-white/5 flex flex-col items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-icons text-3xl text-gray-400">campaign</span> 
+<span class="text-sm font-bold text-gray-200">Declare</span>
+</button>
+<button class="col-span-1 h-24 bg-red-900/20 active:bg-red-900/40 hover:bg-red-900/30 rounded-2xl border border-red-500/20 flex flex-col items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-icons text-3xl text-red-500">front_hand</span>
+<span class="text-sm font-bold text-red-100">End Innings</span>
+</button>
+</div>
+</div>
+<div class="h-6"></div>
+</div>
+</div>
+</body></html>

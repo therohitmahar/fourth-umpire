@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@theme {
+  --color-primary: #FF6B00;
+  --color-primary-dark: #CC5500;
+  --color-background-light: #f8f9fa;
+  --color-background-dark: #121212;
+  --color-surface-dark: #1e1e1e;
+  --color-surface-light: #ffffff;
+  
+  --font-display: "Lexend", sans-serif;
+
+  --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom variant for class-based dark mode if needed, though usually automatic if set in config.
+   In v4, currently we can force class strategy via standard CSS if the variant isn't behaving.
+   But let's stick to basics. */
+
+:root {
+  font-family: 'Lexend', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}

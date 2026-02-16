@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Match Settings Adjustment</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF6B00","primary-dark": "#CC5500",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#121212",
+                        "surface-dark": "#1e1e1e",
+                        "surface-light": "#ffffff",
+                        "deep-dark": "#0E1A13", // Custom requested background
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .high-contrast-text {
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(600px, 100dvh);
+            touch-action: manipulation;
+        }
+        .content-blur {
+            filter: blur(4px) brightness(0.7);
+            pointer-events: none;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-deep-dark font-display h-screen flex flex-col overflow-hidden text-gray-100 selection:bg-primary selection:text-white relative">
+<header class="flex-none pt-12 px-4 pb-4 flex items-center justify-between z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/5 hover:bg-white/10 active:bg-primary/20 text-white transition-all">
+<span class="material-icons text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-wide uppercase text-gray-200">Match Settings</h1>
+<div class="w-10"></div> 
+</header>
+<main class="flex-grow flex flex-col px-6 py-4 overflow-y-auto no-scrollbar gap-8">
+<section class="flex flex-col items-center justify-center flex-grow py-4">
+<h2 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-6">Total Overs</h2>
+<div class="flex items-center justify-between w-full max-w-xs gap-6">
+<button class="w-20 h-20 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 active:bg-primary active:border-primary active:scale-95 transition-all shadow-lg">
+<span class="material-icons text-4xl text-white">remove</span>
+</button>
+<div class="flex-1 h-32 flex flex-col items-center justify-center bg-black/30 rounded-3xl border border-white/5 shadow-inner">
+<span class="text-7xl font-black text-primary tabular-nums tracking-tighter leading-none">20</span>
+</div>
+<button class="w-20 h-20 rounded-2xl bg-primary border border-primary flex items-center justify-center hover:bg-primary-dark active:scale-95 transition-all shadow-lg shadow-primary/20">
+<span class="material-icons text-4xl text-white">add</span>
+</button>
+</div>
+<p class="mt-4 text-xs text-gray-500 font-medium">Tap &amp; hold to change quickly</p>
+</section>
+<section class="space-y-4">
+<div class="bg-white/5 rounded-2xl p-4 border border-white/5 flex items-center justify-between">
+<div>
+<h3 class="text-base font-bold text-gray-200">Wide Ball</h3>
+<p class="text-xs text-gray-500">Runs awarded for a wide</p>
+</div>
+<div class="flex bg-black/40 p-1 rounded-xl border border-white/5">
+<button class="px-5 py-2 rounded-lg text-sm font-bold bg-primary text-white shadow-sm transition-all">1</button>
+<button class="px-5 py-2 rounded-lg text-sm font-bold text-gray-400 hover:text-white transition-all">2</button>
+</div>
+</div>
+<div class="bg-white/5 rounded-2xl p-4 border border-white/5 flex items-center justify-between">
+<div>
+<h3 class="text-base font-bold text-gray-200">No Ball</h3>
+<p class="text-xs text-gray-500">Runs awarded for a no-ball</p>
+</div>
+<div class="flex bg-black/40 p-1 rounded-xl border border-white/5">
+<button class="px-5 py-2 rounded-lg text-sm font-bold bg-transparent text-gray-400 hover:text-white transition-all">1</button>
+<button class="px-5 py-2 rounded-lg text-sm font-bold bg-primary text-white shadow-sm transition-all">2</button>
+</div>
+</div>
+</section>
+<section class="mt-auto pt-8 pb-6">
+<button class="w-full py-4 rounded-2xl bg-red-500/10 border border-red-500/30 text-red-500 font-bold uppercase tracking-wide hover:bg-red-500/20 active:bg-red-500 active:text-white transition-all flex items-center justify-center gap-2 group">
+<span class="material-icons group-active:text-white transition-colors">restart_alt</span>
+                Reset Match
+            </button>
+<p class="text-center text-[10px] text-gray-600 mt-3 uppercase tracking-wider">This action cannot be undone</p>
+</section>
+</main>
+
+</body></html>

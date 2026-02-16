@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Match Over History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF6B00",
+                        "primary-dark": "#CC5500",
+                        "background-dark": "#0E1A13", 
+                        "surface-dark": "#16261D", 
+                        "surface-light": "#ffffff",
+                        "nav-bg": "#0E1A13",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(600px, 100dvh);
+            touch-action: manipulation;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display h-screen flex flex-col overflow-hidden text-white selection:bg-primary selection:text-white">
+<nav class="flex-none bg-nav-bg text-white pt-safe-top pb-0 shadow-md z-50 border-b border-gray-800/50">
+<div class="h-8 w-full bg-nav-bg"></div> 
+<div class="flex items-center justify-between px-2 w-full max-w-md mx-auto">
+<button class="flex-1 py-4 text-center relative font-medium text-gray-400 hover:text-white transition-colors tracking-wide">
+                SCORING
+            </button>
+<button class="flex-1 py-4 text-center relative font-bold text-primary tracking-wide">
+                HISTORY
+                <span class="absolute bottom-0 left-0 w-full h-1 bg-primary rounded-t-full"></span>
+</button>
+<button class="flex-1 py-4 text-center relative font-medium text-gray-400 hover:text-white transition-colors tracking-wide">
+                SUMMARY
+            </button>
+</div>
+</nav>
+<main class="flex-grow overflow-y-auto no-scrollbar w-full max-w-md mx-auto px-4 py-6 space-y-4">
+<article class="bg-surface-dark rounded-2xl p-4 active:scale-[0.99] transition-transform cursor-pointer border border-white/5 hover:border-primary/30">
+<div class="flex justify-between items-center mb-3">
+<span class="text-lg font-bold text-white tracking-wide">Over 14</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-primary tabular-nums">14</span>
+<span class="text-xs font-bold text-gray-400 uppercase">Runs</span>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar items-center">
+<div class="flex-none w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-black text-sm shadow-lg shadow-primary/20">
+                    6
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-primary/20 text-primary border border-primary/50 flex items-center justify-center font-black text-sm">
+                    4
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-orange-900/40 text-orange-400 border border-orange-500/30 flex items-center justify-center font-bold text-[10px] leading-tight flex-col">
+<span>NB</span>
+<span class="-mt-0.5">+1</span>
+</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm shadow-lg shadow-primary/20 border-2 border-white/20">
+                    W
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">
+                    0
+                </div>
+</div>
+<div class="mt-3 pt-3 border-t border-white/5 flex justify-between items-center text-xs text-gray-500">
+<span>Bowler: Bumrah</span>
+<span>Score: 142/2</span>
+</div>
+</article>
+<article class="bg-surface-dark rounded-2xl p-4 active:scale-[0.99] transition-transform cursor-pointer border border-white/5 hover:border-primary/30">
+<div class="flex justify-between items-center mb-3">
+<span class="text-lg font-bold text-white tracking-wide">Over 13</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-gray-200 tabular-nums">5</span>
+<span class="text-xs font-bold text-gray-400 uppercase">Runs</span>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar items-center">
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">
+                    0
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+</div>
+<div class="mt-3 pt-3 border-t border-white/5 flex justify-between items-center text-xs text-gray-500">
+<span>Bowler: Shami</span>
+<span>Score: 128/1</span>
+</div>
+</article>
+<article class="bg-surface-dark rounded-2xl p-4 active:scale-[0.99] transition-transform cursor-pointer border border-white/5 hover:border-primary/30">
+<div class="flex justify-between items-center mb-3">
+<span class="text-lg font-bold text-white tracking-wide">Over 12</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-gray-200 tabular-nums">9</span>
+<span class="text-xs font-bold text-gray-400 uppercase">Runs</span>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar items-center">
+<div class="flex-none w-10 h-10 rounded-full bg-primary/20 text-primary border border-primary/50 flex items-center justify-center font-black text-sm">
+                    4
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">
+                    0
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    2
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">
+                    1
+                </div>
+</div>
+<div class="mt-3 pt-3 border-t border-white/5 flex justify-between items-center text-xs text-gray-500">
+<span>Bowler: Bumrah</span>
+<span>Score: 123/1</span>
+</div>
+</article>
+<article class="bg-surface-dark rounded-2xl p-4 active:scale-[0.99] transition-transform cursor-pointer border border-white/5 hover:border-primary/30 opacity-75 hover:opacity-100">
+<div class="flex justify-between items-center mb-3">
+<span class="text-lg font-bold text-white tracking-wide">Over 11</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-gray-500 tabular-nums">0</span>
+<span class="text-xs font-bold text-gray-500 uppercase">Runs (Maiden)</span>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar items-center">
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+</div>
+<div class="mt-3 pt-3 border-t border-white/5 flex justify-between items-center text-xs text-gray-500">
+<span>Bowler: Jadeja</span>
+<span>Score: 114/1</span>
+</div>
+</article>
+<article class="bg-surface-dark rounded-2xl p-4 active:scale-[0.99] transition-transform cursor-pointer border border-white/5 hover:border-primary/30">
+<div class="flex justify-between items-center mb-3">
+<span class="text-lg font-bold text-white tracking-wide">Over 10</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-gray-200 tabular-nums">18</span>
+<span class="text-xs font-bold text-gray-400 uppercase">Runs</span>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar items-center">
+<div class="flex-none w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-black text-sm shadow-lg shadow-primary/20">6</div>
+<div class="flex-none w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-black text-sm shadow-lg shadow-primary/20">6</div>
+<div class="flex-none w-10 h-10 rounded-full bg-primary/20 text-primary border border-primary/50 flex items-center justify-center font-black text-sm">4</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">1</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/10 text-white flex items-center justify-center font-bold text-sm">1</div>
+<div class="flex-none w-10 h-10 rounded-full bg-white/5 text-gray-400 flex items-center justify-center font-bold text-sm">0</div>
+</div>
+<div class="mt-3 pt-3 border-t border-white/5 flex justify-between items-center text-xs text-gray-500">
+<span>Bowler: Siraj</span>
+<span>Score: 114/1</span>
+</div>
+</article>
+</main>
+<div class="h-6 w-full bg-nav-bg"></div> 
+
+</body></html>

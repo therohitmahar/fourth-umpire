@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Match Setup Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                    "primary": "#FF6B00","primary-hover": "#e56000",
+                    "background-dark": "#0E1A13","surface-dark": "#16261D",
+                    "surface-light": "#1E3326",
+                },
+                fontFamily: {
+                    "display": ["Lexend", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(600px, 100dvh);
+            background-color: #0E1A13;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-white min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white">
+<header class="sticky top-0 z-50 bg-background-dark/95 backdrop-blur-md border-b border-white/5 px-4 py-4 flex items-center justify-between">
+<button class="p-2 -ml-2 rounded-full hover:bg-white/10 active:scale-95 transition-transform text-gray-400">
+<span class="material-icons text-2xl">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-wide uppercase text-gray-200">Match Setup</h1>
+<div class="w-10"></div> 
+</header>
+<main class="flex-1 flex flex-col px-4 pt-6 pb-24 space-y-8 max-w-md mx-auto w-full">
+<div class="flex items-center gap-2 mb-2">
+<div class="h-1 flex-1 bg-primary rounded-full"></div>
+<div class="h-1 flex-1 bg-white/10 rounded-full"></div>
+<div class="h-1 flex-1 bg-white/10 rounded-full"></div>
+</div>
+<section class="space-y-4 pt-2">
+<div class="flex items-baseline justify-between">
+<h2 class="text-sm font-semibold text-primary uppercase tracking-wider">Overs per Innings</h2>
+<span class="text-xs text-gray-500">Step 1 of 3</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="relative group bg-surface-dark border border-white/5 hover:border-primary/50 active:scale-95 transition-all rounded-2xl p-6 flex flex-col items-start justify-between h-32">
+<span class="material-icons text-gray-600 mb-auto">speed</span>
+<div>
+<span class="text-4xl font-bold text-white block -mb-1">5</span>
+<span class="text-xs text-gray-400 font-medium uppercase tracking-wider">Quick Match</span>
+</div>
+</button>
+<button class="relative group bg-surface-dark border border-white/5 hover:border-primary/50 active:scale-95 transition-all rounded-2xl p-6 flex flex-col items-start justify-between h-32">
+<span class="material-icons text-gray-600 mb-auto">timelapse</span>
+<div>
+<span class="text-4xl font-bold text-white block -mb-1">10</span>
+<span class="text-xs text-gray-400 font-medium uppercase tracking-wider">Standard</span>
+</div>
+</button>
+<button class="relative group bg-surface-dark border border-white/5 hover:border-primary/50 active:scale-95 transition-all rounded-2xl p-6 flex flex-col items-start justify-between h-32">
+<span class="material-icons text-gray-600 mb-auto">sports_cricket</span>
+<div>
+<span class="text-4xl font-bold text-white block -mb-1">20</span>
+<span class="text-xs text-gray-400 font-medium uppercase tracking-wider">T20</span>
+</div>
+</button>
+<button class="relative group bg-surface-dark border border-white/5 hover:border-primary/50 active:scale-95 transition-all rounded-2xl p-6 flex flex-col items-start justify-between h-32">
+<span class="material-icons text-gray-600 mb-auto">history</span>
+<div>
+<span class="text-4xl font-bold text-white block -mb-1">50</span>
+<span class="text-xs text-gray-400 font-medium uppercase tracking-wider">ODI</span>
+</div>
+</button>
+<button class="col-span-2 relative group bg-primary active:scale-95 transition-all rounded-2xl p-6 flex flex-row items-center justify-between h-24 shadow-[0_0_20px_rgba(255,107,0,0.2)]">
+<div class="flex flex-col items-start">
+<span class="text-2xl font-bold text-white">Custom</span>
+<span class="text-xs text-white/80 font-medium uppercase tracking-wider">Set Manually</span>
+</div>
+<div class="bg-white/20 rounded-full p-2">
+<span class="material-icons text-white">edit</span>
+</div>
+<div class="absolute top-3 right-3 bg-white text-primary rounded-full p-0.5 shadow-sm">
+<span class="material-icons text-xs block font-bold">check</span>
+</div>
+</button>
+</div>
+</section>
+<div class="mt-4 bg-surface-dark/50 border border-dashed border-white/10 rounded-xl p-4 flex gap-3 items-start">
+<span class="material-icons text-gray-500 text-sm mt-0.5">info</span>
+<p class="text-xs text-gray-400 leading-relaxed">
+                You can change the number of overs later if the match gets shortened due to rain or bad light.
+            </p>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-background-dark via-background-dark to-transparent pt-12 z-40">
+<div class="max-w-md mx-auto w-full">
+<button class="w-full bg-primary hover:bg-primary-hover active:scale-[0.98] transition-all h-14 rounded-lg flex items-center justify-center gap-2 shadow-lg shadow-primary/20 group">
+<span class="text-white font-bold text-lg tracking-wide uppercase">Next</span>
+<span class="material-icons text-white group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</footer>
+
+</body></html>
